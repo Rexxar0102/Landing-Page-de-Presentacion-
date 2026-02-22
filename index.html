@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuray Fonseca | Desarrollador Web & Productor Multimedia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">YFM<span>.</span></a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#sobre-mi" class="nav-link">Sobre Mi</a>
+                <a href="#habilidades" class="nav-link">Habilidades</a>
+                <a href="#multimedia" class="nav-link">Multimedia</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting animate-text">Hola, soy</p>
+                <h1 class="hero-name animate-text">Yuray Fonseca Martinez</h1>
+                <h2 class="hero-title animate-text">
+                    <span class="typing"></span>
+                </h2>
+                <p class="hero-description animate-text">
+                    Tecnico Informatico | Universidad de Ciencias Informaticas - La Habana, Cuba
+                </p>
+                <div class="hero-buttons animate-text">
+                    <a href="#contacto" class="btn btn-primary">Contactame</a>
+                    <a href="#habilidades" class="btn btn-secondary">Ver Habilidades</a>
+                </div>
+            </div>
+            <div class="hero-image animate-image">
+                <div class="profile-container">
+                    <div class="profile-ring"></div>
+                    <div class="profile-ring ring-2"></div>
+                    <div class="profile-placeholder">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <section class="about" id="sobre-mi">
+        <div class="container">
+            <h2 class="section-title">Sobre Mi</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Soy un profesional multidisciplinario de <strong>25 anos</strong> con una pasion por la tecnologia y la creacion de contenido digital. Mi enfoque combina las habilidades tecnicas del desarrollo de software con la creatividad de la produccion audiovisual.
+                    </p>
+                    <p>
+                        Como <strong>Desarrollador Web</strong>, tengo <strong>2 anos de experiencia</strong> trabajando con tecnologias modernas, construyendo aplicaciones robustas y escalables. Me especializo en desarrollo backend con Node.js y Nest.js, aunque tambien tengo solidos conocimientos en frontend con Angular.
+                    </p>
+                    <p>
+                        Mas alla del codigo, cuento con mas de <strong>5 anos de experiencia</strong> como <strong>Productor de Audio</strong> en FL Studio y como <strong>Editor de Video</strong>, dominando herramientas como Adobe Premiere, Sony Vegas Studio y CapCut.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Anos Programando</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Produccion Audio</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Edicion Video</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="habilidades">
+        <div class="container">
+            <h2 class="section-title">Habilidades Tecnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <h3>Node.js</h3>
+                    <p>Desarrollo de APIs RESTful y aplicaciones del lado del servidor</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="90"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-feather"></i>
+                    </div>
+                    <h3>Nest.js</h3>
+                    <p>Framework escalable para aplicaciones backend empresariales</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>PostgreSQL & Prisma</h3>
+                    <p>Gestion de bases de datos y ORM moderno</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-angular"></i>
+                    </div>
+                    <h3>Angular</h3>
+                    <p>Desarrollo de aplicaciones web frontend robustas</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python & Django</h3>
+                    <p>Desarrollo backend y automatizacion de tareas</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="75"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Lenguaje base con 2 anos de experiencia activa</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="90"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="multimedia" id="multimedia">
+        <div class="container">
+            <h2 class="section-title">Produccion Multimedia</h2>
+            <div class="multimedia-grid">
+                <div class="multimedia-card">
+                    <div class="multimedia-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Produccion de Audio</h3>
+                    <p>Mas de 5 anos de experiencia creando beats, mezclas y produccion musical profesional.</p>
+                    <div class="tools-list">
+                        <span class="tool-tag">FL Studio</span>
+                    </div>
+                </div>
+
+                <div class="multimedia-card">
+                    <div class="multimedia-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Edicion de Video</h3>
+                    <p>5 anos editando contenido visual para diferentes plataformas y propositos.</p>
+                    <div class="tools-list">
+                        <span class="tool-tag">Adobe Premiere</span>
+                        <span class="tool-tag">Sony Vegas</span>
+                        <span class="tool-tag">CapCut</span>
+                    </div>
+                </div>
+
+                <div class="multimedia-card">
+                    <div class="multimedia-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Inteligencia Artificial</h3>
+                    <p>Uso estrategico de IA para potenciar la productividad y calidad del trabajo.</p>
+                    <div class="tools-list">
+                        <span class="tool-tag">ChatGPT</span>
+                        <span class="tool-tag">DeepSeek</span>
+                        <span class="tool-tag">HeyGen</span>
+                        <span class="tool-tag">Kimi</span>
+                        <span class="tool-tag">Qwen</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contactame</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>¿Trabajamos juntos?</h3>
+                    <p>Estoy disponible para proyectos freelance, colaboraciones y oportunidades laborales. No dudes en contactarme.</p>
+                    <div class="contact-links">
+                        <a href="mailto:yurayfonseca@email.com" class="contact-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>yurayfonseca@email.com</span>
+                        </a>
+                        <a href="#" class="contact-link">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="#" class="contact-link">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Tu Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Tu Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Asunto">
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Tu Mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Enviar Mensaje</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span>Yuray Fonseca</span>
+                    <p>Desarrollador Web & Productor Multimedia</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Yuray Fonseca Martinez. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
